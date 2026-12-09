@@ -1,0 +1,22 @@
+name: prek
+
+# The pre-commit stage of .pre-commit-config.yaml; the commit-msg and pre-push hooks only run locally
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions:
+  contents: read
+
+jobs:
+  prek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: j178/prek-action@v3.1.1

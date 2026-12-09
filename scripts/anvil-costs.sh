@@ -17,7 +17,7 @@ unzip -qo server.jar META-INF/versions/26.3/server-26.3.jar -d vanilla
 unzip -qo vanilla/META-INF/versions/26.3/server-26.3.jar 'data/minecraft/enchantment/*' 'data/minecraft/tags/*' -d vanilla
 if [ "${UPDATE:-}" = 1 ]; then
   rm -rf "$ROOT/src/vanilla/enchantment"; mkdir -p "$ROOT/src/vanilla"
-  cp -r vanilla/data/minecraft/enchantment "$ROOT/src/vanilla/"
+  cp -R vanilla/data/minecraft/enchantment "$ROOT/src/vanilla/"
 elif ! diff -r vanilla/data/minecraft/enchantment "$ROOT/src/vanilla/enchantment" >&2; then
   echo "src/vanilla/enchantment differs from the 26.3 jar: rerun with UPDATE=1" >&2
   exit 1
