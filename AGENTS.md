@@ -44,7 +44,8 @@ Written in TypeScript with [Sandstone](https://sandstone.dev) 1.2 (which targets
   `ci:`, `docs:`, `chore:`...), checked by commitlint (`commitlint.config.ts`). `bun install` sets up
   [prek](https://prek.j178.dev) hooks (`.pre-commit-config.yaml`): commitlint on each message, file
   checks (actionlint, shellcheck, JSON/YAML, whitespace) on commit and in `prek.yml` in CI, and a
-  signature check on push; `commitlint.yml` checks pushes to main, PR
+  signature check on push (`check-signed-commit` runs `git verify-commit`, so SSH signing also needs
+  `gpg.ssh.allowedSignersFile`); `commitlint.yml` checks pushes to main, PR
   commits and PR titles (squash merges use the title).
 - Sandstone docs: https://sandstone.dev, and the typed API in `node_modules/sandstone/src`.
 

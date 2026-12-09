@@ -8,9 +8,10 @@ on:
   pull_request:
     types: [opened, edited, synchronize, reopened]
 
+# A new commit on a PR replaces its running lint. Each push to the default branch lints only its own
+# commits, so it gets its own group: in a shared one, a newer push would drop an older pending run
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  # A new commit on a PR replaces its running lint; pushes to the default branch each lint their own commits
+  group: ${{ github.workflow }}-${{ github.event_name == 'pull_request' && github.ref || github.sha }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 permissions:
