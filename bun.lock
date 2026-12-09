@@ -10,6 +10,7 @@
       "devDependencies": {
         "@commitlint/cli": "^21.3.0",
         "@commitlint/config-conventional": "^21.3.0",
+        "@j178/prek": "^0.6.1",
         "@types/bun": "^1.4.5",
         "sandstone-cli": "^2.6.9",
         "typescript": "^7.0.2",
@@ -95,6 +96,28 @@
     "@inquirer/select": ["@inquirer/select@5.2.8", "", { "dependencies": { "@inquirer/ansi": "^2.0.10", "@inquirer/core": "^12.0.6", "@inquirer/figures": "^2.0.10", "@inquirer/type": "4.2.1" }, "peerDependencies": { "@types/node": ">=18" }, "optionalPeers": ["@types/node"] }, "sha512-BklkkAAOpjdCfuQw5fVGcDuhKxA7T1iBpn6b2JUvDDdkIsO3Ftlg+WnWUCVpkUBFagL2o036OFW+xL4lC9wIPw=="],
 
     "@inquirer/type": ["@inquirer/type@4.2.1", "", { "peerDependencies": { "@types/node": ">=18" }, "optionalPeers": ["@types/node"] }, "sha512-lDkPsnv5M5CcYB2T1qTc3dobNTPkVr4DU3Ic2Q6SW8/qVRHgvzdRdmVZ6YqG9Ag1aJTeMsLU0s0WPRh3CZWDQQ=="],
+
+    "@j178/prek": ["@j178/prek@0.6.1", "", { "optionalDependencies": { "@j178/prek-android-arm64": "0.6.1", "@j178/prek-darwin-arm64": "0.6.1", "@j178/prek-darwin-x64": "0.6.1", "@j178/prek-linux-arm64-gnu": "0.6.1", "@j178/prek-linux-arm64-musl": "0.6.1", "@j178/prek-linux-riscv64-gnu": "0.6.1", "@j178/prek-linux-x64-gnu": "0.6.1", "@j178/prek-linux-x64-musl": "0.6.1", "@j178/prek-win32-arm64-msvc": "0.6.1", "@j178/prek-win32-x64-msvc": "0.6.1" }, "bin": { "prek": "bin/prek.js" } }, "sha512-PFw7qmRdq3dSmf24lHDkDToWdFpF9jDdouTHJWKnosxQi9NlTnTU2Q7l3VrLm35pau7y9QT+VVap/WX+vXLOjw=="],
+
+    "@j178/prek-android-arm64": ["@j178/prek-android-arm64@0.6.1", "", { "os": "android", "cpu": "arm64" }, "sha512-TYI/QKeO4HAY89ODLpXePuI/Zdof3N5Nq9vcQ5TieQa8P18EU8B9Szrr9PHUSj4sZg61NcOJSDPSh5ONzOa7VA=="],
+
+    "@j178/prek-darwin-arm64": ["@j178/prek-darwin-arm64@0.6.1", "", { "os": "darwin", "cpu": "arm64" }, "sha512-C2QIHgLHGuhVwjHfOuepHo8pXrvAeWjGaDWbdJMnUgaga4vtA8PRpL908O/FXJ/P7t9FJ6MeQZJBKiKKRlULxw=="],
+
+    "@j178/prek-darwin-x64": ["@j178/prek-darwin-x64@0.6.1", "", { "os": "darwin", "cpu": "x64" }, "sha512-gr96gBJLW2Xnt/cR89S3UqC3ckEqytwKdMOD5Yzb1qg9qY240iPmUbshgWAXTVQlQNc61EdHBzOGuurq90Ulug=="],
+
+    "@j178/prek-linux-arm64-gnu": ["@j178/prek-linux-arm64-gnu@0.6.1", "", { "os": "linux", "cpu": "arm64" }, "sha512-UzJggvjzS90oMdfv1CtfmHK6RpaqI8GdPtEEuvUVnZ4NYtRJth3WVHF5HdukGkAyrKuEOvTbLvDh+YVtc4qTgw=="],
+
+    "@j178/prek-linux-arm64-musl": ["@j178/prek-linux-arm64-musl@0.6.1", "", { "os": "linux", "cpu": "arm64" }, "sha512-+LehmS03eE7itS2qh2FGQ3593PF5hQpElLY9Salec18790KDQUm0ZlJ7AezR3FTU5ws2M0cO5nxRlK+o2REFNA=="],
+
+    "@j178/prek-linux-riscv64-gnu": ["@j178/prek-linux-riscv64-gnu@0.6.1", "", { "os": "linux", "cpu": "none" }, "sha512-wNfUMAhMjYi6OgB9Fbw6rfg2yF28DrJ7msECnibsvkq8TOprEBkfuJt4rxjFykp4UCgC9zx+pUoqTl3IEp+FrQ=="],
+
+    "@j178/prek-linux-x64-gnu": ["@j178/prek-linux-x64-gnu@0.6.1", "", { "os": "linux", "cpu": "x64" }, "sha512-2d8wPQzwWitD9OfoLbz2UezWaJgIjyoIc4nA0Jyek/z+bLiqNFvi3V/wIR6Ab6+0DEeg7JYFghivbwydQ3vJzQ=="],
+
+    "@j178/prek-linux-x64-musl": ["@j178/prek-linux-x64-musl@0.6.1", "", { "os": "linux", "cpu": "x64" }, "sha512-JLLeIm2+34z1H+45HHqCf0EPX44hJyDI4+xgIH0jlzhEdvfjz1N8YvLDAO1PYoRZEymGCvmB1krgFI796AWMWA=="],
+
+    "@j178/prek-win32-arm64-msvc": ["@j178/prek-win32-arm64-msvc@0.6.1", "", { "os": "win32", "cpu": "arm64" }, "sha512-bvBfMMZcBypd9tC2TAlyHNbxR2csCXbSNFsyhWpU4ZLvlx0YigLZoBhs2LP69iS+pATvUCfdH6yZ9E5233AFfQ=="],
+
+    "@j178/prek-win32-x64-msvc": ["@j178/prek-win32-x64-msvc@0.6.1", "", { "os": "win32", "cpu": "x64" }, "sha512-buJMY2YxnCHDl3YHvRAktPCLfKq92+Lbs128sCX7oqLOZ8FtR77sFuKE0Ic+dEwSC3snF1p8oWurq04ghZqJ7Q=="],
 
     "@parcel/watcher": ["@parcel/watcher@2.6.0", "", { "dependencies": { "detect-libc": "^2.0.3", "is-glob": "^4.0.3", "node-addon-api": "^7.0.0", "picomatch": "^4.0.4" }, "optionalDependencies": { "@parcel/watcher-android-arm64": "2.6.0", "@parcel/watcher-darwin-arm64": "2.6.0", "@parcel/watcher-darwin-x64": "2.6.0", "@parcel/watcher-freebsd-x64": "2.6.0", "@parcel/watcher-linux-arm-glibc": "2.6.0", "@parcel/watcher-linux-arm-musl": "2.6.0", "@parcel/watcher-linux-arm64-glibc": "2.6.0", "@parcel/watcher-linux-arm64-musl": "2.6.0", "@parcel/watcher-linux-x64-glibc": "2.6.0", "@parcel/watcher-linux-x64-musl": "2.6.0", "@parcel/watcher-win32-arm64": "2.6.0", "@parcel/watcher-win32-x64": "2.6.0" } }, "sha512-7FNeNl8NCE7aINx7WXiKQrPYZWC/hvrTsmk6zmxbI7LTXE7hVek/n8AfVgpe2y82zl3w0HvCHN0bVKMBoJcC0w=="],
 

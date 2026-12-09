@@ -1,3 +1,4 @@
+# shellcheck shell=bash
 # Sourced by the server test scripts. log_problems <log> prints the warnings and errors in a server
 # log and succeeds if there are any, minus the known harmless lines below.
 log_problems() {

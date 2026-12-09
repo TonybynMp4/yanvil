@@ -14,3 +14,10 @@ updates:
     groups:
       actions:
         patterns: ['*']
+  - package-ecosystem: pre-commit
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      hooks:
+        patterns: ['*']

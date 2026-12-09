@@ -8,9 +8,11 @@ on:
   pull_request:
     types: [opened, edited, synchronize, reopened]
 
+# A new commit on a PR replaces its running lint. Each push to the default branch lints only its own
+# commits, so it gets its own group: in a shared one, a newer push would drop an older pending run
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  group: ${{ github.workflow }}-${{ github.event_name == 'pull_request' && github.ref || github.sha }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 permissions:
   contents: read
@@ -18,6 +20,7 @@ permissions:
 jobs:
   commitlint:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
         with:

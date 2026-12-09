@@ -20,7 +20,7 @@ rm -rf bundle classes run; mkdir -p classes run/world/datapacks
 unzip -qo server.jar 'META-INF/versions/*' 'META-INF/libraries/*' -d bundle
 CP=$(find "$DIR/bundle" -name '*.jar' | sort | paste -sd:)
 javac -nowarn -cp "$CP" -d classes "$ROOT/harness/PlayerTest.java"
-cp -r "$PACK" run/world/datapacks/yanvil
+cp -R "$PACK" run/world/datapacks/yanvil
 cd run
 echo eula=true > eula.txt
 printf '%s\n' level-seed=12345 online-mode=false server-port=25596 > server.properties
