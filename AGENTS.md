@@ -42,7 +42,8 @@ Written in TypeScript with [Sandstone](https://sandstone.dev) 1.2 (which targets
   since the previous version tag.
 - Commits: [Conventional Commits](https://www.conventionalcommits.org) (`feat:`, `fix:`, `test:`,
   `ci:`, `docs:`, `chore:`...), checked by commitlint (`commitlint.config.ts`). `bun install` points
-  git at `.githooks/`, whose `commit-msg` hook runs it; `commitlint.yml` checks pushes to main, PR
+  git at `.githooks/`, whose `commit-msg` hook runs it and whose `pre-commit` hook refuses unsigned
+  commits; `commitlint.yml` checks pushes to main, PR
   commits and PR titles (squash merges use the title).
 - Sandstone docs: https://sandstone.dev, and the typed API in `node_modules/sandstone/src`.
 
