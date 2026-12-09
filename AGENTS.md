@@ -47,6 +47,14 @@ Written in TypeScript with [Sandstone](https://sandstone.dev) 1.2 (which targets
   signature check on push (`check-signed-commit` runs `git verify-commit`, so SSH signing also needs
   `gpg.ssh.allowedSignersFile`); `commitlint.yml` checks pushes to main, PR
   commits and PR titles (squash merges use the title).
+  GitHub doesn't need an allowed-signers file to show commits as verified, but `git verify-commit`
+  does. Set it up once for an SSH key:
+
+  ```sh
+  mkdir -p ~/.config/git
+  echo "$(git config user.email) namespaces=\"git\" $(cat ~/.ssh/id_ed25519.pub)" >> ~/.config/git/allowed_signers
+  git config --global gpg.ssh.allowedSignersFile ~/.config/git/allowed_signers
+  ```
 - Sandstone docs: https://sandstone.dev, and the typed API in `node_modules/sandstone/src`.
 
 ## Sources of information
