@@ -8,7 +8,7 @@
     "build": "sand build",
     "watch": "sand watch",
     "typecheck": "tsc -p .",
-    "prepare": "git config core.hooksPath .githooks && chmod +x .githooks/*",
+    "prepare": "git config core.hooksPath .githooks",
     "commitlint": "commitlint --from origin/main --to HEAD --verbose"
   },
   "devDependencies": {
