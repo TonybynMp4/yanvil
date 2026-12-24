@@ -14,10 +14,10 @@
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
-    "@j178/prek": "^0.6.1",
-    "@types/bun": "^1.4.5",
+    "@j178/prek": "^0.6.2",
+    "@types/bun": "^1.5.0",
     "sandstone-cli": "^2.6.9",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "dependencies": {
     "sandstone": "~1.2.36"
